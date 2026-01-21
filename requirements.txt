@@ -1,0 +1,4 @@
+ursina
+noise
+screeninfo
+pyobjc-framework-Cocoa; sys_platform == 'darwin'
